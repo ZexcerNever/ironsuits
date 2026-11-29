@@ -1,0 +1,19 @@
+{
+  "itemGroup.ironmod": "Железные костюмы",
+  "item.ironmod.arc_reactor": "Дуговой реактор",
+  "key.ironmod.repulsor": "Выстрел репульсора",
+  "key.ironmod.special": "Спец-способность костюма",
+  "key.categories.ironmod": "Железные костюмы",
+  "item.ironmod.mark3_helmet": "Шлем Mark III",
+  "item.ironmod.mark3_chestplate": "Нагрудник Mark III",
+  "item.ironmod.mark3_leggings": "Поножи Mark III",
+  "item.ironmod.mark3_boots": "Ботинки Mark III",
+  "item.ironmod.mark85_helmet": "Шлем Mark 85",
+  "item.ironmod.mark85_chestplate": "Нагрудник Mark 85",
+  "item.ironmod.mark85_leggings": "Поножи Mark 85",
+  "item.ironmod.mark85_boots": "Ботинки Mark 85",
+  "item.ironmod.warmachine_helmet": "Шлем Воитель",
+  "item.ironmod.warmachine_chestplate": "Нагрудник Воитель",
+  "item.ironmod.warmachine_leggings": "Поножи Воитель",
+  "item.ironmod.warmachine_boots": "Ботинки Воитель"
+}
